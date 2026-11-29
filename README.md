@@ -1,5 +1,5 @@
-# Hi, I'm Saksham Raj 👋
-
+# Hi, I'm Saksham Raj 👋 
+#### ![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white)
 **AI-focused undergraduate** — B.Sc. Physical Science (Hons.), Computer Science major at Atma Ram Sanatan Dharma College, University of Delhi.
 
 I build agentic RAG pipelines, AI chatbots and recommendation systems, and I like turning research problems into software people can actually use. Research experience in **cheminformatics**.
@@ -57,3 +57,4 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 ![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white)
 
+#### Thanks to Claude Sonnet 5.5 for Postfolio designing
