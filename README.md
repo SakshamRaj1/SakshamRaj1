@@ -9,11 +9,13 @@ assets/Saksham_Raj_CV.pdf
 apps-script/Code.gs
 ```
 
-Open `index.html` to preview (or run `python3 -m http.server`). To publish, upload the folder to GitHub Pages, Netlify, Vercel, etc.
+Open `index.html` to preview (or run `python3 -m http.server`). =
 
 ## Contact form → Google Sheet
 
-The form posts to a small Google Apps Script that you own (a static site cannot write to a Sheet by itself).
+The form posts to a small Google Apps Script that I own (a static site cannot write to a Sheet by itself).
+
+To do the same, follow the steps:
 
 1. Open your spreadsheet → **Extensions → Apps Script**. Replace everything with `apps-script/Code.gs`. Save.
 2. In the function dropdown pick **`authorizeAndTest`** and click **Run**. Approve the permission prompt
@@ -39,4 +41,4 @@ The big visuals on the Projects page are original SVG illustrations (no screensh
 `<svg class="art …">` inside a project's `.plate-art` with `<img src="assets/your-shot.png" alt="…">`.
 
 ## Editing content
-All text lives in the HTML files and comes from your CV and repo READMEs.
+All text lives in the HTML files and comes from CV and Github repo READMEs.
