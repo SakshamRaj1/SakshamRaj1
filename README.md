@@ -6,19 +6,11 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 **Research interests:** Multi-Hop Retrieval · Language Models (LLMs) · NLP · Cheminformatics · Cybersecurity
 
----
 
 ## 🔭 What I'm working on
 
 - **SawLaw** — an agent-oriented, vectorless pipeline over a hierarchical Indian legal knowledge tree (the Constitution + 4 statutes, ~945 pages), with page-level citations. Growing into a Legal Knowledge Graph with multi-hop reasoning.
 
-## 🧪 Featured projects
-
-You can make the project names appear as plain bold text instead of clickable hyperlinks. This removes the anchor styling while keeping the project descriptions clean.
-
-Replace your Featured projects section with:
-
-Writing
 
 ## 🧪 Featured projects
 
