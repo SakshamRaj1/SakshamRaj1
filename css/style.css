@@ -461,3 +461,7 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-14px);trans
 
 .mq-wrap{overflow:hidden;padding:14px 0 10px;margin-top:-4px}
 html{overflow-x:clip}
+
+/* Hide oversized headings until they've been fitted (prevents the "zoomed" first paint). */
+.js:not(.fitted) h1.kin,.js:not(.fitted) .display,.js:not(.fitted) .h2{visibility:hidden}
+@media (prefers-reduced-motion:no-preference){.js h1.kin,.js .display,.js .h2{transition:opacity .35s}}
