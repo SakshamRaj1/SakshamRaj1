@@ -54,4 +54,4 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 [![Email](https://img.shields.io/badge/Email-sakshamraj1%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sakshamraj1@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sakshamraj1-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshamraj1)
-[Portfolio](https://sakshamraj1.github.io/SakshamRaj1/)
+[![Portfolio](https://sakshamraj1.github.io/SakshamRaj1/)
