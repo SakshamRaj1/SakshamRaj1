@@ -1,4 +1,4 @@
-# Saksham Raj — Portfolio
+# Saksham Raj : Portfolio
 
 Plain HTML, CSS and JavaScript. No build step, no dependencies (fonts load from Google Fonts).
 
