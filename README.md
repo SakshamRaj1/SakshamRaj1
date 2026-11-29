@@ -14,14 +14,22 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 ## 🧪 Featured projects
 
+You can make the project names appear as plain bold text instead of clickable hyperlinks. This removes the anchor styling while keeping the project descriptions clean.
+
+Replace your Featured projects section with:
+
+Writing
+
+## 🧪 Featured projects
+
 | Project | What it is | Stack |
-|---|---|---|
-| **[SawLaw](https://github.com/SakshamRaj1/AgenticLawVectorlessGraphRAG)** | Agentic legal retrieval with deterministic document-tree indexing and page-level citations | Python, LangGraph, LiteLLM, PageIndex, Tavily |
-| **[ChemSmileAI](https://github.com/SakshamRaj1/ChemSmileAI)** | Molecular analysis & similarity search across 2.9M ChEMBL compounds, 35+ descriptors; also an Android app | Python, Flask, RDKit, FPSim2, React Native, Expo |
-| **[Medivya](https://github.com/SakshamRaj1/Medivya-Medical-Chatbot)** | RAG medical-information chatbot | Flask, LangChain, Pinecone, Gemini API |
-| **[Movie Recommender](https://github.com/SakshamRaj1/movie-recommendation-systeem)** | Content-based recommendations using cosine similarity, deployed on Streamlit | Python, Scikit-learn, Streamlit, TMDB API |
-| **[GovtInsight](https://github.com/23f2001648/GovtInsight)** | Civic-tech platform to track manifesto promises, vote and file complaints | Flask, MySQL, JavaScript |
-| **[Dept. of OR website concept](https://github.com/SakshamRaj1/or.du.ac.in)** | Independent university-style website concept (not the official site) | HTML, CSS, JavaScript |
+| --- | --- | --- |
+| **SawLaw** | Agentic legal retrieval with deterministic document-tree indexing and page-level citations · [GitHub](<https://github.com/SakshamRaj1/AgenticLawVectorlessGraphRAG>) | Python, LangGraph, LiteLLM, PageIndex, Tavily |
+| **ChemSmileAI** | Molecular analysis & similarity search across 2.9M ChEMBL compounds, 35+ descriptors; also an Android app · [GitHub](<https://github.com/SakshamRaj1/ChemSmileAI>) | Python, Flask, RDKit, FPSim2, React Native, Expo |
+| **Medivya** | RAG medical-information chatbot · [GitHub](<https://github.com/SakshamRaj1/Medivya-Medical-Chatbot>) | Flask, LangChain, Pinecone, Gemini API |
+| **Movie Recommender** | Content-based recommendations using cosine similarity, deployed on Streamlit · [GitHub](<https://github.com/SakshamRaj1/movie-recommendation-systeem>) | Python, Scikit-learn, Streamlit, TMDB API |
+| **GovtInsight** | Civic-tech platform to track manifesto promises, vote and file complaints · [GitHub](<https://github.com/23f2001648/GovtInsight>) | Flask, MySQL, JavaScript |
+| **Dept. of OR website concept** | Independent university-style website concept (not the official site) · [GitHub](<https://github.com/SakshamRaj1/or.du.ac.in>) | HTML, CSS, JavaScript |
 
 ## 🧰 Toolkit
 
