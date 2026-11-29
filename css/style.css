@@ -463,5 +463,5 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-14px);trans
 html{overflow-x:clip}
 
 /* Hide oversized headings until they've been fitted (prevents the "zoomed" first paint). */
-.js:not(.fitted) h1.kin,.js:not(.fitted) .display,.js:not(.fitted) .h2{visibility:hidden}
+.js:not(.fitted) h1.kin,.js:not(.fitted) .display,.js:not(.fitted) .h2{opacity:0}
 @media (prefers-reduced-motion:no-preference){.js h1.kin,.js .display,.js .h2{transition:opacity .35s}}
