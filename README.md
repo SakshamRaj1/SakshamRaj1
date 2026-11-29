@@ -10,7 +10,7 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 ## 🔭 What I'm working on
 
-- **[SawLaw](https://github.com/SakshamRaj1/AgenticLawVectorlessGraphRAG)** — an agent-oriented, vectorless pipeline over a hierarchical Indian legal knowledge tree (the Constitution + 4 statutes, ~945 pages), with page-level citations. Growing into a Legal Knowledge Graph with multi-hop reasoning.
+- **SawLaw** — an agent-oriented, vectorless pipeline over a hierarchical Indian legal knowledge tree (the Constitution + 4 statutes, ~945 pages), with page-level citations. Growing into a Legal Knowledge Graph with multi-hop reasoning.
 - Studying *Linear Algebra: A Gateway to AI-ML* with the Mathematics Training and Talent Search Trust (MTTS).
 
 ## 🧪 Featured projects
