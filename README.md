@@ -1,6 +1,6 @@
 # Hi, I'm Saksham Raj 👋 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white)]((https://SakshamRaj1.github.io/SakshamRaj1/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white)](https://SakshamRaj1.github.io/SakshamRaj1/)
 
 **AI-focused undergraduate** — B.Sc. Physical Science (Hons.), Computer Science major at Atma Ram Sanatan Dharma College, University of Delhi.
 
