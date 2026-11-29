@@ -52,6 +52,9 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 
 ## 📫 Get in touch
 
-[![Email](https://img.shields.io/badge/Email-sakshamraj1%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sakshamraj1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sakshamraj1-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshamraj1)
-[![Portfolio](https://sakshamraj1.github.io/SakshamRaj1/)
+![Email](https://img.shields.io/badge/Email-sakshamraj1%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)
+
+![LinkedIn](https://img.shields.io/badge/LinkedIn-sakshamraj1-0A66C2?style=flat&logo=linkedin&logoColor=white)
+
+![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white)
+
