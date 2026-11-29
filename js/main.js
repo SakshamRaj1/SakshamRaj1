@@ -171,6 +171,13 @@
         else $$(".w", ln).forEach(function (w) { max = Math.max(max, w.getBoundingClientRect().width + pl); });
       });
       if (max > avail && avail > 0) kin.style.fontSize = (parseFloat(getComputedStyle(kin).fontSize) * avail / max * 0.97).toFixed(1) + "px";
+      // Phones: the whole headline must fit in the first screen (intro text may sit below the fold).
+      if (innerWidth <= 760) {
+        for (var k = 0; k < 4; k++) {
+          var top = kin.getBoundingClientRect().top + scrollY, room = innerHeight - top - 14, h = kin.offsetHeight;
+          if (room > 80 && h > room) kin.style.fontSize = (parseFloat(getComputedStyle(kin).fontSize) * room / h * 0.98).toFixed(1) + "px"; else break;
+        }
+      }
       letters.forEach(function (s, i) { s.style.setProperty("--w", prev[i] || 800); });
       measured = false;
     }
