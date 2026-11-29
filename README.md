@@ -18,7 +18,7 @@ I build agentic RAG pipelines, AI chatbots and recommendation systems, and I lik
 | Project | What it is | Stack |
 |---|---|---|
 | **[SawLaw](https://github.com/SakshamRaj1/AgenticLawVectorlessGraphRAG)** | Agentic legal retrieval with deterministic document-tree indexing and page-level citations | Python, LangGraph, LiteLLM, PageIndex, Tavily |
-| **[ChemSmileAI](https://github.com/SakshamRaj1/ChemSmileAI)** ([Mobile](https://github.com/SakshamRaj1/ChemSmileAI-Mobile)) | Molecular analysis & similarity search across 2.9M ChEMBL compounds, 35+ descriptors; also an Android app | Python, Flask, RDKit, FPSim2, React Native, Expo |
+| **[ChemSmileAI](https://github.com/SakshamRaj1/ChemSmileAI)** | Molecular analysis & similarity search across 2.9M ChEMBL compounds, 35+ descriptors; also an Android app | Python, Flask, RDKit, FPSim2, React Native, Expo |
 | **[Medivya](https://github.com/SakshamRaj1/Medivya-Medical-Chatbot)** | RAG medical-information chatbot | Flask, LangChain, Pinecone, Gemini API |
 | **[Movie Recommender](https://github.com/SakshamRaj1/movie-recommendation-systeem)** | Content-based recommendations using cosine similarity, deployed on Streamlit | Python, Scikit-learn, Streamlit, TMDB API |
 | **[GovtInsight](https://github.com/23f2001648/GovtInsight)** | Civic-tech platform to track manifesto promises, vote and file complaints | Flask, MySQL, JavaScript |
