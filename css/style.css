@@ -135,7 +135,7 @@ main{display:block}
 .in .wm > span,.wm.in > span{transform:none}
 
 /* ---------- HERO ---------- */
-.hero{min-height:100svh;padding:calc(var(--nav-h) + 26px) var(--pad) 28px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.hero{min-height:min(100svh,700px);padding:calc(var(--nav-h) + 26px) var(--pad) 28px;display:flex;flex-direction:column;position:relative;overflow:hidden}
 .hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;border-top:2px solid var(--ink);padding-top:12px}
 .hero-meta div{font-family:var(--f-m);font-size:12px;letter-spacing:.04em;text-transform:uppercase;line-height:1.5}
 .hero-meta span{display:block;color:var(--mute)}
@@ -426,7 +426,9 @@ body.leaving main,body.leaving .foot{opacity:0;transform:translateY(-14px);trans
   body{font-size:17px}
   .nav ul{display:none}.menu-btn{display:block}
   .hero-meta{grid-template-columns:1fr 1fr}
-  h1.kin{font-size:clamp(64px,22.5vw,170px)}
+  .hero{min-height:0;padding-bottom:18px}
+  h1.kin{font-size:clamp(64px,22.5vw,170px);margin-top:6px;padding:2vh 0 1vh}
+  .hero-foot{margin-top:18px}
   h1.kin .ln{white-space:normal}
   h1.kin .l2{padding-left:10px}h1.kin .l4{padding-left:18px}
   .hero-foot{grid-template-columns:1fr}
