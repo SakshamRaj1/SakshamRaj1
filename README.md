@@ -1,6 +1,6 @@
 # Hi, I'm Saksham Raj 👋
 
-**AI-focused undergraduate** — B.Sc. Physical Science (Hons.), Computer Science major & Physics minor at Atma Ram Sanatan Dharma College, University of Delhi.
+**AI-focused undergraduate** — B.Sc. Physical Science (Hons.), Computer Science major at Atma Ram Sanatan Dharma College, University of Delhi.
 
 I build agentic RAG pipelines, AI chatbots and recommendation systems, and I like turning research problems into software people can actually use. Research experience in **cheminformatics**.
 
