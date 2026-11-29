@@ -19,11 +19,11 @@
 
   var nodes = [
     { id: "me", label: "SR", r: 24, core: true, info: "<b>Saksham Raj</b>  -> the five atoms are my research interest area." },
-    { id: "mh", label: "Multi-hop retrieval", short: "Multi-hop", r: 16, info: "<b>Multi-Hop Retrieval</b> — SawLaw enforces multi-hop reasoning over a legal knowledge graph." },
-    { id: "llm", label: "LLMs", r: 16, info: "<b>Language Models</b> — Medivya (Gemini API, RAG) and SawLaw (LangGraph, LiteLLM)." },
-    { id: "nlp", label: "NLP", r: 14, info: "<b>NLP</b> — one of my listed research interest areas." },
-    { id: "chem", label: "Cheminformatics", r: 16, info: "<b>Cheminformatics</b> — research internship at DES Pune University, where I built ChemSmileAI." },
-    { id: "cyber", label: "Cybersecurity", r: 15, info: "<b>Cybersecurity</b> — Coursera course (University of Maryland) and a shortlisting for APCSIP-2026." }
+    { id: "mh", label: "Multi-hop retrieval", short: "Multi-hop", r: 16, info: "<b>Multi-Hop Retrieval</b>: SawLaw enforces multi-hop reasoning over a legal knowledge graph." },
+    { id: "llm", label: "LLMs", r: 16, info: "<b>Language Models</b>: Medivya (Gemini API, RAG) and SawLaw (LangGraph, LiteLLM)." },
+    { id: "nlp", label: "NLP", r: 14, info: "<b>NLP</b>: one of my research interest areas." },
+    { id: "chem", label: "Cheminformatics", r: 16, info: "<b>Cheminformatics</b>: research internship at DES Pune University, where I built ChemSmileAI." },
+    { id: "cyber", label: "Cybersecurity", r: 15, info: "<b>Cybersecurity</b>: Coursera course (University of Maryland) and a shortlisting for APCSIP-2026." }
   ];
   var edges = [["me", "mh"], ["me", "llm"], ["me", "nlp"], ["me", "chem"], ["me", "cyber"], ["mh", "llm"], ["llm", "nlp"]];
   var byId = {}; nodes.forEach(function (n) { byId[n.id] = n; });
