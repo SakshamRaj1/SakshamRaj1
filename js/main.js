@@ -187,9 +187,15 @@
   fitAll();
   var revealed = false;
   function reveal() { if (revealed) return; revealed = true; fitAll(); root.classList.add("fitted"); }
-  function afterFonts() { (doc.fonts && doc.fonts.ready ? doc.fonts.ready : Promise.resolve()).then(reveal); }
-  if (doc.readyState === "complete") afterFonts(); else addEventListener("load", afterFonts);
-  setTimeout(reveal, 1800); // safety net: never leave headings hidden (e.g. slow font request)
+  // Wait only for the headline font itself (max ~0.6s), not for the whole page to finish loading.
+  var fontWait = (doc.fonts && doc.fonts.load)
+    ? Promise.race([doc.fonts.load('900 1em Archivo').catch(function () {}), new Promise(function (r) { setTimeout(r, 600); })])
+    : Promise.resolve();
+  fontWait.then(reveal);
+  setTimeout(reveal, 900); // safety net
+  // If the font arrives later than that, quietly re-fit.
+  if (doc.fonts && doc.fonts.addEventListener) doc.fonts.addEventListener("loadingdone", queueFit);
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(queueFit);
 
   /* ---------- touch: animate project figures when they scroll into view ---------- */
   if (!fine && "IntersectionObserver" in window) {
